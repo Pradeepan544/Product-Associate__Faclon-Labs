@@ -45,7 +45,7 @@ Worked on transforming the existing Steam Trap Failure Detection monitoring expe
 
 **Focus:** Product Transformation · Industrial IoT · AI-Assisted Development · Analytics
 
-[Explore Case Study →](./steam-trap-analytics/README.md)
+[Explore Case Study →](./Stream Trap Analytics Dashboard/README.md)
 
 ---
 
