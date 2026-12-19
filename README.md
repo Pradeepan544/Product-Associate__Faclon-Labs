@@ -45,7 +45,7 @@ Worked on transforming the existing Steam Trap Failure Detection monitoring expe
 
 **Focus:** Product Transformation · Industrial IoT · AI-Assisted Development · Analytics
 
-[Explore Case Study →](./Product-Associate__Faclon-Labs/Stream-Trap-Analytics-Dashboard/README.md)
+[Explore Case Study →](https://github.com/Pradeepan544/Product-Associate__Faclon-Labs/blob/main/Stream%20Trap%20Analytics%20Dashboard/README.md)
 
 ---
 
